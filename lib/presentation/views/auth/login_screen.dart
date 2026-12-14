@@ -4,6 +4,7 @@ import 'package:amk_bank_project/core/shared/extensions.dart';
 import 'package:amk_bank_project/core/utils/app_colors.dart';
 import 'package:amk_bank_project/presentation/controllers/auth/login_notifier.dart';
 import 'package:amk_bank_project/presentation/controllers/localization/language_notifier.dart';
+import 'package:amk_bank_project/presentation/views/location/location_screen.dart';
 import 'package:amk_bank_project/presentation/views/auth/signup_screen.dart';
 import 'package:amk_bank_project/presentation/views/home/home_screen.dart';
 import 'package:amk_bank_project/presentation/widgets/app_button_widget.dart';
@@ -172,6 +173,18 @@ class LoginScreen extends ConsumerWidget {
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                     children: [
+                      _FooterItem(
+                        icon: Icons.location_pin,
+                        label: AppString.location.tr(ref),
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => const LocationScreen(),
+                            ),
+                          );
+                        },
+                      ),
                       _FooterItem(
                         icon: Icons.chat_bubble_outline,
                         label: AppString.chat.tr(ref),

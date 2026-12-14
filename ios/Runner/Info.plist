@@ -46,11 +46,12 @@
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 
-		<key>NSCameraUsageDescription</key>
+	<key>NSCameraUsageDescription</key>
 	<string>This app needs access to the camera to take photos or videos.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>This app needs access to the photo library to upload QR codes.</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>This app needs access to the microphone for video recording.</string>
+	
 </dict>
 </plist>

@@ -88,6 +88,8 @@ class AppTextformfieldWidget extends StatelessWidget {
       controller: controller,
       style: textStyle ?? Theme.of(context).textTheme.bodyMedium,
       decoration: InputDecoration(
+        filled: true,
+        fillColor: fillColor ?? Colors.white,
         label: Text(label ?? '', style: Theme.of(context).textTheme.bodyMedium),
         hintText: hintText,
         prefixIcon: prefixIcon,

@@ -1,6 +1,5 @@
 import 'package:amk_bank_project/core/utils/app_colors.dart';
 import 'package:amk_bank_project/core/utils/enum/app_textformfield_enum.dart';
-import 'package:amk_bank_project/data/models/name_model.dart';
 import 'package:amk_bank_project/presentation/controllers/country/country_notifier.dart';
 import 'package:amk_bank_project/presentation/controllers/country/country_state.dart';
 import 'package:amk_bank_project/presentation/controllers/localization/language_notifier.dart';

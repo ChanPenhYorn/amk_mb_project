@@ -68,4 +68,24 @@ class AppString {
   static String get confirmPassword => "confirm_password";
   static String get alreadyHaveAccount => "already_have_account";
   static String get fullName => "full_name";
+
+  // Location Screen
+  static String get location => "location";
+  static String get atm => "atm";
+  static String get branch => "branch";
+  static String get searchLocation => "search_location";
+  static String get nearMe => "near_me";
+  static String get openNow => "open_now";
+  static String get closed => "closed";
+  static String get getDirection => "get_direction";
+
+  // Mock Data
+  static String get amkHeadOffice => "amk_head_office";
+  static String get amkHeadOfficeAddress => "amk_head_office_address";
+  static String get aeonMall1Atm => "aeon_mall_1_atm";
+  static String get aeonMall1AtmAddress => "aeon_mall_1_atm_address";
+  static String get orusseyBranch => "orussey_branch";
+  static String get orusseyBranchAddress => "orussey_branch_address";
+  static String get riversideAtm => "riverside_atm";
+  static String get riversideAtmAddress => "riverside_atm_address";
 }
